@@ -1,0 +1,12 @@
+# Third-party Dynamixel SDK, installed locally (see matlab/README.md)
+matlab/src/DynamixelLib/
+
+# Local header image for the app (see matlab/README.md)
+matlab/Images/
+
+# Motion recordings saved by the app
+matlab/Recordings/
+
+# MATLAB autosave and editor files
+*.asv
+*.m~
